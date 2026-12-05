@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Audio Mode</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top">
+    <select id="lang" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1 id="title">Audio Mode</h1>
+      <p id="sub" class="muted"></p>
+    </div>
+    <label class="switch big">
+      <input type="checkbox" id="enabled" />
+      <span class="track"></span>
+    </label>
+  </section>
+
+  <section class="card" id="siteCard">
+    <div class="row">
+      <div class="grow">
+        <div class="label" id="siteLabel"></div>
+        <div class="muted host" id="siteHost" dir="ltr"></div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="siteOn" />
+        <span class="track"></span>
+      </label>
+    </div>
+    <p class="muted small" id="siteNote" hidden></p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div class="grow">
+        <div class="label" id="optBlock"></div>
+        <div class="muted small" id="optBlockHint"></div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="blockVideo" />
+        <span class="track"></span>
+      </label>
+    </div>
+    <div class="row">
+      <div class="grow">
+        <div class="label" id="optPreload"></div>
+        <div class="muted small" id="optPreloadHint"></div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="preloadNone" />
+        <span class="track"></span>
+      </label>
+    </div>
+    <div class="row">
+      <div class="grow">
+        <div class="label" id="optBadge"></div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="showBadge" />
+        <span class="track"></span>
+      </label>
+    </div>
+  </section>
+
+  <section class="card stats">
+    <div>
+      <div class="num" id="total">0</div>
+      <div class="muted small" id="statsLabel"></div>
+    </div>
+    <div class="pageStat">
+      <div class="num" id="pageNum">0</div>
+      <div class="muted small" id="pageLabel"></div>
+    </div>
+  </section>
+
+  <section class="reload" id="reloadBar" hidden>
+    <span id="reloadHint"></span>
+    <button id="reloadBtn" type="button"></button>
+  </section>
+
+  <footer class="muted small" id="foot"></footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
